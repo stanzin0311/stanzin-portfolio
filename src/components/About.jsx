@@ -34,7 +34,7 @@ const About = () => {
                 I focus on building things that feel intentional and easy to use.
               </p>
 
-              <p className="quote">“Simplify until it speaks.”</p>
+              <p className="quote">“Comparison is the thief of joy.”</p>
             </div>
           </div>
 
